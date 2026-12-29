@@ -1,28 +1,28 @@
 class Revu < Formula
-  desc "Fast, memory-safe terminal diff/review tool (a Rust port of hunk)"
+  desc "Fast, memory-safe terminal diff/review tool"
   homepage "https://github.com/lgbarn/revu"
-  version "0.3.1"
+  version "0.5.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/lgbarn/revu/releases/download/v#{version}/revu-aarch64-apple-darwin.tar.gz"
-      sha256 "8c442ed3245dfc82f9a2e5b232e2ad81ffcc0849f6bc1f824385bb4483c1df71"
+      sha256 "594740c96de6104349ba4b38f9a2605efbaee1040a3dc39fa40496968b2df886"
     end
     on_intel do
       url "https://github.com/lgbarn/revu/releases/download/v#{version}/revu-x86_64-apple-darwin.tar.gz"
-      sha256 "63e5e6c88630c6cb149ce80fc5ccb2d692c3511760896384e28e01e1352f6270"
+      sha256 "9bbfbfbabcbcf8ceeb367fbb047109af2bf75f0b658f37c7ffc960267b009d10"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/lgbarn/revu/releases/download/v#{version}/revu-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "78b300fcc95abbf74597042c11979fc3b40364f320bb86174a3d4f8b2a88dde1"
+      sha256 "04e546d4b3ca0ae738604dc7821fe15574ef1ec59996d60b5285a76694b4de64"
     end
     on_intel do
       url "https://github.com/lgbarn/revu/releases/download/v#{version}/revu-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b1882d6372d9042b48fbe3f91d319763cad4fe7ac2f9791d9e3a2acaf67ee49b"
+      sha256 "ae7e73fbab842a3737878eab63e4cd9dea5916794e01e8b9a7d40f4a79e43909"
     end
   end
 
